@@ -1853,20 +1853,26 @@ router.post('/demo-user', verifyToken, isAdmin, async (req, res) => {
       demoPassword: plainPassword
     });
 
-    // 3. Seed Realistic Demo Voters if org has no voters
+    // 3. Seed 100 Realistic Demo Voters if org has no voters
     let sampleVotersCount = 0;
     const existingVoters = await Voter.countDocuments({ organizationId: orgId });
     if (existingVoters === 0) {
       const supportStatuses = ['core', 'core', 'swing', 'swing', 'opposition', 'unmarked'];
-      const sampleVoters = SAMPLE_DEMO_NAMES.map((item, idx) => {
+      const migrantCities = ['सूरत, गुजरात', 'मुंबई', 'दिल्ली', 'बेंगलुरु', 'पुणे'];
+      const DEMO_VOTER_COUNT = 100;
+      const sampleVoters = Array.from({ length: DEMO_VOTER_COUNT }, (_, idx) => {
+        const base = SAMPLE_DEMO_NAMES[idx % SAMPLE_DEMO_NAMES.length];
+        const cycle = Math.floor(idx / SAMPLE_DEMO_NAMES.length);
         const serialNo = idx + 1;
-        const wardNo = String((idx % 3) + 1);
-        const partNo = String(10 + (idx % 2));
+        const wardNo = String((idx % 5) + 1);
+        const partNo = String(10 + (idx % 5));
         const epicPrefix = 'RJX';
         const epicNum = String(1000000 + randomCode * 100 + serialNo);
-        const isFemale = item.relType === 'पति';
-        const age = 22 + (idx * 3) % 45;
+        const isFemale = base.relType === 'पति';
+        const age = 20 + (idx * 3) % 52;
         const voted = idx % 3 === 0;
+        const houseNo = String(Number(base.house) + cycle * 200);
+        const isMigrant = idx % 15 === 4;
 
         return {
           _id: `voter_demo_${randomCode}_${serialNo}`,
@@ -1874,26 +1880,26 @@ router.post('/demo-user', verifyToken, isAdmin, async (req, res) => {
           wardNo,
           partNo,
           serialNo,
-          nameEn: item.en,
-          nameHi: item.hi,
+          nameEn: cycle === 0 ? base.en : `${base.en} (${cycle + 1})`,
+          nameHi: cycle === 0 ? base.hi : `${base.hi}`,
           age,
           gender: isFemale ? 'स्त्री' : 'पुरुष',
-          relationType: item.relType,
-          relativeNameEn: item.relEn,
-          relativeNameHi: item.relHi,
-          houseNo: item.house,
-          houseNoHi: item.house,
+          relationType: base.relType,
+          relativeNameEn: base.relEn,
+          relativeNameHi: base.relHi,
+          houseNo,
+          houseNoHi: houseNo,
           mobileNo: '9829' + String(100000 + serialNo * 1234).slice(0, 6),
-          caste: item.caste,
+          caste: base.caste,
           supportStatus: supportStatuses[idx % supportStatuses.length],
           voted,
           votedAt: voted ? new Date() : null,
           surety: idx % 2 === 0 ? 'पक्का' : 'संभावित',
           notes: idx === 0 ? 'वार्ड के प्रमुख सम्मानित नागरिक' : '',
-          isMigrant: idx === 4 || idx === 12,
-          migrantLocation: idx === 4 ? 'सूरत, गुजरात' : idx === 12 ? 'मुंबई' : '',
+          isMigrant,
+          migrantLocation: isMigrant ? migrantCities[idx % migrantCities.length] : '',
           organizationId: orgId,
-          familyId: `fam_${item.house}`
+          familyId: `fam_${houseNo}`
         };
       });
 
