@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="hi" class="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>गोपनीयता नीति (Privacy Policy) | Chunnav Ranniti </title>
+  <meta name="description" content="Chunnav Ranniti चुनाव प्रबंधन एवं Meta WhatsApp मैसेजिंग हेतु आधिकारिक गोपनीयता नीति।">
+  <link rel="icon" type="image/webp" href="/logo.webp">
+  <style>
+    @font-face {
+      font-family: 'Inter';
+      src: url('/fonts/Inter-latin.woff2') format('woff2');
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Noto Sans Devanagari';
+      src: url('/fonts/NotoSansDevanagari-devanagari.woff2') format('woff2');
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF;
+    }
+    @font-face {
+      font-family: 'Noto Sans Devanagari';
+      src: url('/fonts/NotoSansDevanagari-latin.woff2') format('woff2');
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD;
+    }
+    :root {
+      --primary: #059669;
+      --primary-dark: #047857;
+      --primary-light: #ecfdf5;
+      --accent: #f59e0b;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --border-focus: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .header-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text-main);
+    }
+    .brand-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(5, 150, 105, 0.2);
+    }
+    .brand-title {
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      line-height: 1.2;
+    }
+    .brand-title span { color: var(--primary); }
+    .brand-subtitle {
+      font-size: 11px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .nav-link {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 8px;
+      transition: all 0.2s ease;
+    }
+    .nav-link:hover, .nav-link.active {
+      color: var(--primary);
+      background-color: var(--primary-light);
+    }
+    main {
+      max-width: 960px;
+      margin: 36px auto;
+      padding: 0 20px;
+    }
+    .doc-container {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 40px 48px;
+      box-shadow: 0 4px 24px -2px rgba(15, 23, 42, 0.05);
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #ecfdf5;
+      color: #047857;
+      border: 1px solid #a7f3d0;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 32px;
+      font-weight: 900;
+      letter-spacing: -0.7px;
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+    .meta-bar {
+      font-size: 13px;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+    }
+    h2 {
+      font-size: 20px;
+      font-weight: 800;
+      color: #0f172a;
+      margin-top: 36px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    h2::before {
+      content: "";
+      width: 4px;
+      height: 20px;
+      background: var(--primary);
+      border-radius: 2px;
+      display: inline-block;
+    }
+    p, li {
+      font-size: 15px;
+      color: #334155;
+      margin-bottom: 14px;
+    }
+    ul, ol {
+      padding-left: 24px;
+      margin-bottom: 20px;
+    }
+    li { margin-bottom: 8px; }
+    strong { color: #0f172a; }
+    .alert-box {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-left: 4px solid var(--primary);
+      padding: 16px 20px;
+      border-radius: 12px;
+      margin: 24px 0;
+    }
+    .alert-box h4 {
+      color: #047857;
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .alert-box p {
+      color: #166534;
+      margin-bottom: 0;
+      font-size: 14px;
+    }
+    .contact-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-top: 24px;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      background: #ffffff;
+      padding: 24px 20px;
+      margin-top: 60px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+      margin: 0 8px;
+    }
+    footer a:hover { text-decoration: underline; }
+    @media (max-width: 640px) {
+      .doc-container { padding: 24px 20px; }
+      h1 { font-size: 24px; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a href="/" class="brand-link">
+        <img src="/logo.webp" alt="Chunnav Ranniti" class="brand-logo" style="object-fit: cover;">
+        <div>
+          <div class="brand-title">Chunnav <span>Ranniti</span></div>
+          <div class="brand-subtitle">मतदाता प्रबंधन एवं इलेक्शन मैनेजमेंट</div>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="/privacy.html" class="nav-link active">Privacy Policy</a>
+        <a href="/terms.html" class="nav-link">Terms of Service</a>
+        <a href="/refund.html" class="nav-link">Refund Policy</a>
+        <a href="/contact.html" class="nav-link">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="doc-container">
+      <div class="badge">आधिकारिक कानूनी अनुपालन दस्तावेज</div>
+      <h1>गोपनीयता नीति (Privacy Policy)</h1>
+      <div class="meta-bar">
+        प्लेटफ़ॉर्म: <strong>Chunnav Ranniti</strong> &bull; लागू तिथि: 1 जनवरी 2026 &bull; नवीनतम अद्यतन: अक्टूबर 2026
+      </div>
+
+      <p>
+        <strong>Chunnav Ranniti (चुनाव रणनीति)</strong> में हम प्रत्याशियों, चुनाव कार्यकर्ताओं, बूथ प्रबंधकों और आम नागरिकों (मतदाताओं) की व्यक्तिगत डेटा सुरक्षा और गोपनीयता के प्रति सर्वोच्च रूप से वचनबद्ध हैं। यह नीति स्पष्ट रूप से विवरण देती है कि हम आपके डेटा को किस प्रकार सुरक्षित, पारदर्शी एवं विधि-सम्मत तरीके से संभालते हैं।
+      </p>
+
+      <h2>1. उद्देश्य एवं कार्यक्षेत्र (Scope &amp; Purpose)</h2>
+      <p>
+        Chunnav Ranniti एक समर्पित <strong>डिजिटल चुनाव प्रबंधन एवं मतदाता पर्ची सहायता प्रणाली</strong> है। इसका प्राथमिक उद्देश्य चुनाव आयोग (ECI) द्वारा जारी सार्वजनिक मतदाता सूचियों (Public Electoral Rolls) के आधार पर मतदाताओं को उनकी मतदान केंद्र सूचना (मतदाता सूचना पर्ची / Voter Slip) सुलभ कराना तथा प्रत्याशियों के इलेक्शन मैनेजमेंट के आंतरिक समन्वय को सशक्त बनाना है।
+      </p>
+
+      <h2>2. हम कौन सी जानकारी संसाधित करते हैं (Data We Process)</h2>
+      <ul>
+        <li><strong>संगठन एवं कार्यकर्ता विवरण:</strong> चुनाव प्रत्याशी, चुनाव समिति और अधिकृत कार्यकर्ताओं का नाम, मोबाइल नंबर, ईमेल और सुरक्षित लॉगिन क्रेडेंशियल्स।</li>
+        <li><strong>सार्वजनिक निर्वाचन डेटा (Public Electoral Roll Data):</strong> चुनाव आयोग द्वारा सार्वजनिक डोमेन में प्रकाशित मतदाता सूची से प्राप्त मतदाता का नाम, आयु, लिंग, संबंधी का नाम, मकान संख्या, भाग संख्या, अनुभाग एवं मतदाता पहचान पत्र संख्या (EPIC)।</li>
+        <li><strong>मतदाता सूचना पर्ची प्रेषण संपर्क:</strong> मतदाता द्वारा स्वयं अथवा कार्यकर्ता द्वारा मतदाता के अनुरोध पर उसकी डिजिटल पर्ची भेजने हेतु दर्ज किया गया मोबाइल नंबर।</li>
+        <li><strong>मैसेजिंग मेटाडेटा:</strong> संदेश भेजने का समय, डिलीवरी स्थिति (भेजा गया / प्राप्त हुआ / पढ़ा गया) तथा मेटा WhatsApp बिजनेस क्लाउड एपीआई द्वारा प्रदान किए गए डिलीवरी कोड।</li>
+      </ul>
+
+      <div class="alert-box">
+        <h4>व्यावसायिक डेटा विक्रय पर पूर्ण प्रतिबंध (Strict Zero Commercial Sale Policy)</h4>
+        <p>
+          Chunnav Ranniti किसी भी मतदाता अथवा कार्यकर्ता के फोन नंबर, पते अथवा व्यक्तिगत जानकारी को किसी भी विज्ञापन कंपनी, टेलीमार्केटर, डेटा ब्रोकर या बाह्य व्यावसायिक संस्था को कभी भी नहीं बेचता, किराए पर नहीं देता और न ही व्यापार करता है।
+        </p>
+      </div>
+
+      <h2>3. Meta WhatsApp Cloud API का अनुपालन (WhatsApp Messaging Policies)</h2>
+      <p>हमारी प्रणाली Meta Platforms, Inc. की आधिकारिक <strong>WhatsApp Business Cloud API</strong> के पूर्ण अनुपालन में कार्य करती है:</p>
+      <ul>
+        <li><strong>आधिकारिक संदेश टेम्पलेट्स:</strong> मतदाता सूचना पर्ची तथा चुनाव सूचनाएं केवल Meta द्वारा पूर्व-स्वीकृत (Pre-approved) संदेश प्रारूपों के माध्यम से प्रेषित की जाती हैं।</li>
+        <li><strong>सहमति एवं अनुरोध आधारित प्रेषण:</strong> संदेश केवल मतदाता के स्पष्ट अनुरोध अथवा बूथ सहायता केंद्र पर पर्ची मांगने पर ही भेजे जाते हैं।</li>
+        <li><strong>अनसब्सक्राइब एवं ऑप्ट-आउट (Opt-Out Mechanism):</strong> कोई भी प्राप्तकर्ता किसी भी समय केवल <strong>"STOP"</strong>, <strong>"UNSUBSCRIBE"</strong> अथवा <strong>"बंद करें"</strong> लिखकर जवाब देकर संदेश प्राप्त करना तुरंत बंद कर सकता है। इसके पश्चात उस नंबर पर स्वचालित संदेश प्रेषण तुरंत रोक दिया जाता है।</li>
+        <li><strong>नो-स्पैम नीति:</strong> किसी भी अनपेक्षित या गैर-कानूनी प्रचार संदेशों पर पूर्ण पाबंदी है।</li>
+      </ul>
+
+      <h2>4. सूचना सुरक्षा एवं एन्क्रिप्शन (Security &amp; Encryption)</h2>
+      <p>डेटा की रक्षा के लिए आधुनिक तकनीकी सुरक्षा मानक लागू किए गए हैं:</p>
+      <ul>
+        <li>संपूर्ण वेब एवं एपीआई संचार TLS 1.3 / HTTPS एन्क्रिप्शन से सुरक्षित है।</li>
+        <li>पासवर्ड उद्योग-मानक salted bcrypt एल्गोरिदम से हैश किए जाते हैं।</li>
+        <li>सिस्टम में Role-Based Access Control (RBAC) लागू है, जिससे केवल अधिकृत कार्यकर्ता ही अपने संबंधित वार्ड/बूथ का डेटा देख सकते हैं।</li>
+      </ul>
+
+      <h2>5. डेटा प्रतिधारण एवं हटाने का अधिकार (Data Retention &amp; Erasure)</h2>
+      <p>
+        चुनाव चक्र संपन्न होने के उपरांत अथवा प्रत्याशी/संगठन के अनुरोध पर संबंधित चुनाव डेटाबेस एवं संचार लॉग को हमारे सर्वरों से सुरक्षित रूप से स्थायी तौर पर मिटा (Purge) दिया जाता है। डेटा विलोपन हेतु संगठन हमारे अनुपालन अधिकारी से संपर्क कर सकते हैं।
+      </p>
+
+      <h2>6. भारतीय विधियों का अनुपालन (Legal Compliance)</h2>
+      <p>
+        यह प्लेटफॉर्म भारत के <strong>डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम 2023 (DPDP Act, 2023)</strong>, <strong>सूचना प्रौद्योगिकी अधिनियम 2000 (IT Act 2000)</strong> तथा भारतीय निर्वाचन आयोग (ECI) की आदर्श आचार संहिता (Model Code of Conduct) का पूर्ण सम्मान एवं अनुपालन करता है।
+      </p>
+
+      <h2>7. शिकायत निवारण एवं संपर्क अधिकारी (Grievance Officer)</h2>
+      <div class="contact-card">
+        <p><strong>शिकायत निवारण एवं अनुपालन अधिकारी:</strong> Chunnav Ranniti Compliance Cell</p>
+        <p><strong>सहायता फ़ोन / WhatsApp:</strong> <a href="tel:+919928100644" style="color: var(--primary);">+91 99281 00644</a> / <a href="https://wa.me/919928100644" target="_blank" rel="noreferrer" style="color: var(--primary);">WhatsApp</a></p>
+        <p><strong>वेबसाइट:</strong> <a href="/" target="_blank" rel="noreferrer" style="color: var(--primary);">/</a></p>
+        <p style="margin-bottom:0;"><strong>मुख्यालय:</strong> Chunnav Ranniti, राजस्थान, भारत</p>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Chunnav Ranniti (चुनाव रणनीति). सर्वाधिकार सुरक्षित। &bull;
+    <a href="/privacy.html">Privacy Policy</a> &bull;
+    <a href="/terms.html">Terms of Service</a> &bull;
+    <a href="/refund.html">Refund Policy</a> &bull;
+    <a href="/contact.html">Contact Us</a>
+  </footer>
+
+</body>
+</html>

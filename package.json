@@ -1,0 +1,51 @@
+{
+  "name": "chunnav-ranniti-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/comprehensive_stress_test.js && node test/monkey_edge_case_test.js",
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "backup": "node scripts/backup_db.js",
+    "test:e2e": "node test/e2e-smoke.js",
+    "test:chaos": "node test/chaos-stress-test.js",
+    "test:stress": "node test/comprehensive_stress_test.js",
+    "test:monkey": "node test/monkey_edge_case_test.js",
+    "test:family": "node test/test_family_service.js",
+    "test:glyph": "node tests/glyph_repair.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.20.0",
+    "bcryptjs": "^3.0.3",
+    "cloudinary": "^2.11.0",
+    "compression": "^1.8.2",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.6",
+    "exceljs": "^4.4.0",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.7.1",
+    "helmet": "^8.3.0",
+    "ioredis": "^6.0.0",
+    "json2csv": "^6.0.0-alpha.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.11.1",
+    "multer": "^2.4.0",
+    "node-cache": "^5.1.2",
+    "node-cron": "^4.6.0",
+    "pdf-parse": "^1.1.1",
+    "pdf-to-png-converter": "^4.2.1",
+    "sharp": "^0.34.5",
+    "socket.io": "^4.8.4",
+    "tesseract.js": "^7.0.0",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^11.3.0",
+    "nodemon": "^3.1.14"
+  }
+}
